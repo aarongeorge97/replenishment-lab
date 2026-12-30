@@ -11,7 +11,7 @@ A small simulator of one product at one branch, with three kinds of trouble I kn
 ## What it found
 
 1. **The simple rule won.** A one-number reorder rule, tuned on past data, beat Q-learning on all three branches.
-2. **Checking 4% of orders was as good as checking all of them.** When the agent sometimes adds an extra zero, a person who reads only the unusual orders gets the same cost as one who reads every order.
+2. **Checking 4% of orders was as good as checking all of them.** When the agent sometimes adds an extra zero, a person who reads only the unusual orders gets the same cost as one who reads every order. That 4% is the steady branch and the unreliable-supplier branch. Where stock counts drift it was 10%.
 3. **The light gate misses small mistakes, and they barely matter.** It catches 18% of 1.5× slips and 95% of 10× slips. The small ones it misses cost almost nothing.
 
 ### Cost a day, by policy (lower is better)
